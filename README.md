@@ -21,10 +21,10 @@ Our goal is to collaborate, experiment with technologies, build small projects, 
 
 | Member | GitHub |
 |---|---|
-| Member 1 | @SyntaxSoul |
-| Member 2 | @rachanamca26-eng |
-| Member 3 | @dsouza-sujal11 |
-| Member 4 | @Keertihegde19 |
+| Member 1 | [@SyntaxSoul](https://github.com/SyntaxSoul) |
+| Member 2 | [@rachanamca26-eng](https://github.com/rachanamca26-eng) |
+| Member 3 | [@dsouza-sujal11](https://github.com/dsouza-sujal11) |
+| Member 4 | [@Keertihegde19](https://github.com/Keertihegde19) |
 
 ## 🛠️ What We Will Practice
 
