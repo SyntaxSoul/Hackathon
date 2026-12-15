@@ -19,12 +19,17 @@ Our goal is to collaborate, experiment with technologies, build small projects, 
 
 ## 👥 Team Members
 
-| Member | GitHub |
-|---|---|
-| Member 1 | [@SyntaxSoul](https://github.com/SyntaxSoul) |
-| Member 2 | [@rachanamca26-eng](https://github.com/rachanamca26-eng) |
-| Member 3 | [@dsouza-sujal11](https://github.com/dsouza-sujal11) |
-| Member 4 | [@Keertihegde19](https://github.com/Keertihegde19) |
+| Member    | GitHub |
+|-----------|---|
+| Vinayak P | [@SyntaxSoul](https://github.com/SyntaxSoul) |
+| Rachana S | [@rachanamca26-eng](https://github.com/rachanamca26-eng) |
+| Sujal D   | [@dsouza-sujal11](https://github.com/dsouza-sujal11) |
+| Keerthi H | [@Keertihegde19](https://github.com/Keertihegde19) |
+
+## 📚 Team Knowledge Base
+
+- [Development Glossary](docs/DEVELOPMENT-GLOSSARY.md)
+  — Essential technical terminology for all team members.
 
 ## 🛠️ What We Will Practice
 
@@ -61,17 +66,43 @@ To maintain clean and organized development, we follow a branch-based workflow.
 ```text
 Hackathon/
 │
-├── README.md
+├── frontend/                     # React + Vite
+│   ├── public/
+│   ├── src/
+│   ├── package.json
+│   └── vite.config.js
 │
-├── Practice/
-│   ├── Programming/
-│   ├── Backend/
-│   ├── Frontend/
-│   └── Database/
+├── backend/                      # Java + Spring Boot
+│   ├── .mvn/
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/             # Backend source code
+│   │   │   └── resources/
+│   │   │       ├── db/
+│   │   │       │   └── changelog/ # Liquibase migrations
+│   │   │       └── application.properties
+│   │   └── test/
+│   ├── pom.xml
+│   ├── mvnw
+│   └── mvnw.cmd
 │
-├── Mini-Projects/
+├── docs/                         # Team documentation
+│   └── DEVELOPMENT-GLOSSARY.md
 │
-└── Experiments/
+├── .gitignore
+└── README.md
+```
+
+### 👥 Development Responsibilities
+
+| Directory | Responsibility | Team Members |
+|---|---|---|
+| `frontend/` | React + Vite development | 2 |
+| `backend/` | Spring Boot and REST APIs | 1 |
+| `backend/src/main/resources/db/` | Liquibase database migrations | 1 |
+| `docs/` | Documentation | Everyone |
+
+> This represents our planned repository structure. It will evolve as development progresses.
 ```
 
 *The structure can evolve as our preparation progresses.*
@@ -96,4 +127,3 @@ We aren't waiting for the hackathon to start learning how to work as a team.
 We're preparing to make every minute of the actual hackathon count.
 
 **One Team. One Goal. One Repository.** 🚀
-
