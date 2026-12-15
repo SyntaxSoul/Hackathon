@@ -26,6 +26,11 @@ Our goal is to collaborate, experiment with technologies, build small projects, 
 | Member 3 | [@dsouza-sujal11](https://github.com/dsouza-sujal11) |
 | Member 4 | [@Keertihegde19](https://github.com/Keertihegde19) |
 
+## 📚 Team Knowledge Base
+
+- [Development Glossary](docs/DEVELOPMENT-GLOSSARY.md)
+  — Essential technical terminology for all team members.
+
 ## 🛠️ What We Will Practice
 
 - **Programming:** Problem solving and implementation.
